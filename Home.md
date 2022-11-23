@@ -10,7 +10,7 @@ Welcome to the ros2Nav wiki!
 
 
 bringup.py
-```
+```python
 from launch import LaunchDescription
 from ament_index_python.packages import get_package_share_directory
 from launch_ros.actions import Node
@@ -50,11 +50,9 @@ def generate_launch_description():
 
 `eru.urdf`
 
-```
- <?xml version="1.0" ?>
+```xml
+<?xml version="1.0" ?>
 <robot name="turtlebot3_burger" xmlns:xacro="http://ros.org/wiki/xacro">
-
-
   <link name="base_footprint"/>
 
   <joint name="base_joint" type="fixed">
@@ -64,45 +62,12 @@ def generate_launch_description():
   </joint>
 
   <link name="base_link">
- 
-  </link>
-
-  <joint name="wheel_left_joint" type="continuous">
-    <parent link="base_link"/>
-    <child link="wheel_left_link"/>
-    <origin xyz="0.0 0.08 0.023" rpy="-1.57 0 0"/>
-    <axis xyz="0 0 1"/>
-  </joint>
-
-  <link name="wheel_left_link">
-  
-  </link>
-
-  <joint name="wheel_right_joint" type="continuous">
-    <parent link="base_link"/>
-    <child link="wheel_right_link"/>
-    <origin xyz="0.0 -0.080 0.023" rpy="-1.57 0 0"/>
-    <axis xyz="0 0 1"/>
-  </joint>
-
-  <link name="wheel_right_link">
-
-  </link>
-
-  <joint name="caster_back_joint" type="fixed">
-    <parent link="base_link"/>
-    <child link="caster_back_link"/>
-    <origin xyz="-0.081 0 -0.004" rpy="-1.57 0 0"/>
-  </joint>
-
-  <link name="caster_back_link">
-
   </link>
 
   <joint name="imu_joint" type="fixed">
     <parent link="base_link"/>
     <child link="imu_link"/>
-    <origin xyz="0.00 0 0.05" rpy="0 0 0"/>
+    <origin xyz="-0.007 0 0.05" rpy="0 0 0"/>
   </joint>
 
   <link name="imu_link"/>
@@ -114,11 +79,100 @@ def generate_launch_description():
   </joint>
 
   <link name="base_scan">
-  
   </link>
 
-</robot>
+  <joint name="wheel_left_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="wheel_left_link"/>
+    <origin xyz="0.0 0.08 0.023" rpy="-1.57 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
 
+  <link name="wheel_left_link">
+  </link>
+
+  <joint name="wheel_right_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="wheel_right_link"/>
+    <origin xyz="0.0 -0.080 0.023" rpy="-1.57 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <link name="wheel_right_link">
+  </link>
+
+  <joint name="caster_back_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="caster_back_link"/>
+    <origin xyz="-0.081 0 -0.004" rpy="-1.57 0 0"/>
+  </joint>
+
+  <link name="caster_back_link">
+  </link>
+</robot>
+```
+
+Static TF publisher launch file
+
+```python
+#!/usr/bin/env python3
+#
+# Copyright 2019 ROBOTIS CO., LTD.
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+#
+# Authors: Darby Lim
+
+import os
+
+from ament_index_python.packages import get_package_share_directory
+from launch import LaunchDescription
+from launch.actions import DeclareLaunchArgument
+from launch.substitutions import LaunchConfiguration
+from launch_ros.actions import Node
+
+
+def generate_launch_description():
+    use_sim_time = LaunchConfiguration('use_sim_time', default='false')
+    urdf = '/home/pi/amr_config/eru.urdf'
+
+    # Major refactor of the robot_state_publisher
+    # Reference page: https://github.com/ros2/demos/pull/426
+    with open(urdf, 'r') as infp:
+        robot_desc = infp.read()
+
+    rsp_params = {'robot_description': robot_desc}
+
+    # print (robot_desc) # Printing urdf information.
+
+    return LaunchDescription([
+        DeclareLaunchArgument(
+            'use_sim_time',
+            default_value='false',
+            description='Use simulation (Gazebo) clock if true'),
+        Node(
+            package='robot_state_publisher',
+            executable='robot_state_publisher',
+            output='screen',
+            parameters=[rsp_params, {'use_sim_time': use_sim_time}])
+    ])
+
+```
+
+Start publish static TF
+
+```
+pi@pi-desktop:~$ ros2 launch state_publisher.py
 ```
 
 # SLAM
@@ -141,7 +195,7 @@ cd linorobot2/linorobot2_navigation/maps
 ros2 run nav2_map_server map_saver_cli -f <map_name> --ros-args -p save_map_timeout:=10000.
 ```
 
-```
+```python
 # Copyright (c) 2021 Juan Miguel Jimeno
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -225,7 +279,7 @@ params_file': nav2_config_path
 
 launch file snippet:
 
-```
+```python
 import os
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription
