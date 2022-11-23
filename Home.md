@@ -2,7 +2,7 @@ Welcome to the ros2Nav wiki!
 
 
 
-
+# Bring up
 
 - install IMU : witmotion : witmotion package 
 - install movebase controller: openCR : microros agent and microros Arduino
