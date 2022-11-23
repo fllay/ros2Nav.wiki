@@ -191,6 +191,12 @@ parameters:
 slam_param_name: slam_config_path
 ```
 
+Installation
+
+```
+sudo apt install ros-humble-slam-toolbox
+```
+
 Save a map file
 
 ```
