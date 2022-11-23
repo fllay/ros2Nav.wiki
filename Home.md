@@ -61,3 +61,31 @@ map: LaunchConfiguration("map"),
 use_sim_time': LaunchConfiguration("sim"),
 params_file': nav2_config_path
 ```
+
+
+
+launch file snippet:
+
+```
+   nav2_launch_path = PathJoinSubstitution(
+        [FindPackageShare('nav2_bringup'), 'launch', 'bringup_launch.py']
+    )
+
+    default_map_path = PathJoinSubstitution(
+        [FindPackageShare('linorobot2_navigation'), 'maps', f'{MAP_NAME}.yaml']
+    )
+
+    nav2_config_path = PathJoinSubstitution(
+        [FindPackageShare('linorobot2_navigation'), 'config', 'navigation.yaml']
+    )
+
+
+    IncludeLaunchDescription(
+        PythonLaunchDescriptionSource(nav2_launch_path),
+            launch_arguments={
+                'map': LaunchConfiguration("map"),
+                'use_sim_time': LaunchConfiguration("sim"),
+                'params_file': nav2_config_path
+            }.items()
+        ),
+```
