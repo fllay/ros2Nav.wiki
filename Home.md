@@ -100,12 +100,6 @@ def generate_launch_description():
             description='Enable use_sime_time to true'
         ),
 
-        DeclareLaunchArgument(
-            name='rviz', 
-            default_value='false',
-            description='Run rviz'
-        ),
-
        DeclareLaunchArgument(
             name='map', 
             default_value=default_map_path,
