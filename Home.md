@@ -58,6 +58,6 @@ parameters:
 
 ```
 map: LaunchConfiguration("map"),
-             use_sim_time': LaunchConfiguration("sim"),
-                'params_file': nav2_config_path
+use_sim_time': LaunchConfiguration("sim"),
+params_file': nav2_config_path
 ```
