@@ -44,3 +44,16 @@ def generate_launch_description():
     ])
 
 ```
+
+
+
+
+# Navigation
+
+package: `nav2_bringup`
+launch file: `bringup_launch.py`
+parameters:  
+```map: LaunchConfiguration("map"),
+             use_sim_time': LaunchConfiguration("sim"),
+                'params_file': nav2_config_path
+```
