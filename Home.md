@@ -5,6 +5,23 @@ Welcome to the ros2Nav wiki!
 
 # Base controller
 
+Microros agent to communicate with OpenCR
+
+```
+ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/ttyACM0  -v6
+```
+
+
+Check topic publishing rate
+```
+pi@pi-desktop:~$ ros2 topic hz /odom/unfiltered
+average rate: 48.074
+	min: 0.019s max: 0.025s std dev: 0.00124s window: 50
+average rate: 48.147
+	min: 0.019s max: 0.025s std dev: 0.00117s window: 99
+average rate: 48.082
+	min: 0.019s max: 0.025s std dev: 0.00111s window: 147
+```
 
 
 # Bring up
