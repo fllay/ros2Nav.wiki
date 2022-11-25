@@ -11,6 +11,54 @@ Microros agent to communicate with OpenCR
 ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/ttyACM0  -v6
 ```
 
+EKFekf_filter_node:
+    ros__parameters:
+        frequency: 30.0
+        two_d_mode: true
+        publish_tf: true
+
+        map_frame: map
+        odom_frame: odom
+        base_link_frame: base_footprint
+        world_frame: odom
+
+        #x     , y     , z,
+        #roll  , pitch , yaw,
+        #vx    , vy    , vz,
+        #vroll , vpitch, vyaw,
+        #ax    , ay    , az
+        odom0: odom/unfiltered
+        odom0_config: [false, false, false,
+                        false, false, false,
+                        true,  true,  false,
+                        false, false, true,
+                        false, false, false]
+        
+        odom0_differential: true
+        odom0_relative: false
+
+        imu0: imu/data
+      
+        imu0_config: [false, false, false,
+                      false, false, true,
+                      false, false, false,
+                      false, false, true,
+                      false, false, false]
+
+        imu0_differential: false
+        imu0_relative: true
+        imu0_queue_size: 2
+
+
+
+    
+
+ekf.conf
+
+```
+
+```
+
 
 Check topic publishing rate
 ```
