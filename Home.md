@@ -11,6 +11,8 @@ Microros agent to communicate with OpenCR
 ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/ttyACM0  -v6
 ```
 
+ekf.yaml
+```xml
 EKFekf_filter_node:
     ros__parameters:
         frequency: 30.0
@@ -48,14 +50,6 @@ EKFekf_filter_node:
         imu0_differential: false
         imu0_relative: true
         imu0_queue_size: 2
-
-
-
-    
-
-ekf.conf
-
-```
 
 ```
 
