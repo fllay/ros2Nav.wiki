@@ -12,7 +12,7 @@ ros2 run micro_ros_agent micro_ros_agent serial --dev /dev/ttyACM0  -v6
 ```
 
 ekf.yaml
-```xml
+```yaml
 EKFekf_filter_node:
     ros__parameters:
         frequency: 30.0
