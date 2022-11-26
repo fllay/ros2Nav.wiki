@@ -353,6 +353,20 @@ params_file': nav2_config_path
 launch file snippet:
 
 ```python
+# Copyright (c) 2021 Juan Miguel Jimeno
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http:#www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
 import os
 from launch import LaunchDescription
 from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription
@@ -362,22 +376,20 @@ from launch.conditions import IfCondition
 from launch_ros.substitutions import FindPackageShare
 from launch_ros.actions import Node
 
-MAP_NAME='playground' #change to the name of your own map here
+
 
 def generate_launch_description():
-
+    
 
     nav2_launch_path = PathJoinSubstitution(
         [FindPackageShare('nav2_bringup'), 'launch', 'bringup_launch.py']
     )
 
-    default_map_path = PathJoinSubstitution(
-        [FindPackageShare('linorobot2_navigation'), 'maps', f'{MAP_NAME}.yaml']
-    )
+ 
 
-    nav2_config_path = PathJoinSubstitution(
-        [FindPackageShare('linorobot2_navigation'), 'config', 'navigation.yaml']
-    )
+    #default_map_path = '/home/pi/amr_config/maps/myOfficeDesk.yaml'
+    default_map_path = '/home/pi/amr_config/maps/house1.yaml'
+    nav2_config_path = '/home/pi/amr_config/navigation.yaml'
 
     return LaunchDescription([
         DeclareLaunchArgument(
@@ -385,6 +397,8 @@ def generate_launch_description():
             default_value='false',
             description='Enable use_sime_time to true'
         ),
+
+
 
        DeclareLaunchArgument(
             name='map', 
@@ -399,7 +413,6 @@ def generate_launch_description():
                 'use_sim_time': LaunchConfiguration("sim"),
                 'params_file': nav2_config_path
             }.items()
-        ),
-
+        )
     ])
 ```
