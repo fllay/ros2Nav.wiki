@@ -10,12 +10,21 @@ LiDAR
 
 RpLIDAR
 
+ROS 2 package
 https://github.com/babakhani/rplidar_ros2
 
 LD06 LIDAR
 
+ROS 2 package
 https://github.com/linorobot/ldlidar
 
+
+IMU
+wt61c ttl
+
+https://www.aliexpress.com/item/1005002977858846.html
+ROS 2 package
+https://github.com/ElettraSciComp/witmotion_IMU_ros/tree/ros2
 
 # Base controller
 
