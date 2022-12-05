@@ -3,6 +3,20 @@ Welcome to the ros2Nav wiki!
 
 [RPLiDAR A3M1 ](https://www.seeedstudio.com/RPLiDAR-A3M1-360-Degree-Laser-Scanner-Kit-25M-Range.html?queryID=70e44489656c17974834429c4c542bb5&objectID=118&indexName=bazaar_retailer_products)
 
+
+# Sensors
+
+LiDAR
+
+RpLIDAR
+
+https://github.com/babakhani/rplidar_ros2
+
+LD06 LIDAR
+
+https://github.com/linorobot/ldlidar
+
+
 # Base controller
 
 Microros agent to communicate with OpenCR
