@@ -7,7 +7,7 @@ Welcome to the ros2Nav wiki!
 
 
 
-[DYNAMIXEL XL330-M288-T](Dhttps://www.robotis.us/dynamixel-xl330-m288-t/) $23.90
+[DYNAMIXEL XL330-M288-T](https://www.robotis.us/dynamixel-xl330-m288-t/) $23.90
 
 
 # Sensors
