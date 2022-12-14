@@ -3,6 +3,12 @@ Welcome to the ros2Nav wiki!
 
 [RPLiDAR A3M1 ](https://www.seeedstudio.com/RPLiDAR-A3M1-360-Degree-Laser-Scanner-Kit-25M-Range.html?queryID=70e44489656c17974834429c4c542bb5&objectID=118&indexName=bazaar_retailer_products)
 
+[openRB-150 with motor](https://www.robotis.us/openrb-150-starter-kit/) $45.90
+
+
+
+[DYNAMIXEL XL330-M288-T](Dhttps://www.robotis.us/dynamixel-xl330-m288-t/) $23.90
+
 
 # Sensors
 
