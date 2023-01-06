@@ -10,6 +10,21 @@ Welcome to the ros2Nav wiki!
 [DYNAMIXEL XL330-M288-T](https://www.robotis.us/dynamixel-xl330-m288-t/) $23.90
 
 
+# Switch DDS
+
+Nav2 seems to work well with `cyclonedds`
+
+First install 
+
+```
+sudo apt install ros-humble-cyclonedds
+sudo apt install ros-humble-rmw-cyclonedds-cpp
+```
+
+Then in `.bashrc` add this line
+```
+export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+```
 # Sensors
 
 LiDAR
