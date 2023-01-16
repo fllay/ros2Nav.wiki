@@ -3,11 +3,14 @@ Welcome to the ros2Nav wiki!
 
 [RPLiDAR A3M1 ](https://www.seeedstudio.com/RPLiDAR-A3M1-360-Degree-Laser-Scanner-Kit-25M-Range.html?queryID=70e44489656c17974834429c4c542bb5&objectID=118&indexName=bazaar_retailer_products)
 
+
+[ld06 LiDAR](https://www.aliexpress.com/item/1005003521368426.html?spm=a2g0o.productlist.main.1.50f4df14J2Fsxx&algo_pvid=4dd0cead-d2e5-4cb4-a69d-e2d24f022479&algo_exp_id=4dd0cead-d2e5-4cb4-a69d-e2d24f022479-0&pdp_ext_f=%7B%22sku_id%22%3A%2212000028809964462%22%7D&pdp_npi=2%40dis%21THB%215478.52%213287.11%21%21%21%21%21%40211bf31716738393529707328d0715%2112000028809964462%21sea&curPageLogUid=HBOTxrX2o8w7) $ $99.99
+
 [openRB-150 with motor](https://www.robotis.us/openrb-150-starter-kit/) $45.90
-
-
-
 [DYNAMIXEL XL330-M288-T](https://www.robotis.us/dynamixel-xl330-m288-t/) $23.90
+[FPX330-S101 4pcs Set](https://www.robotis.us/fpx330-s101-4pcs-set/) $8.70
+[TB3 Wheel Tire Set-ISW-01 (2ea)](https://www.robotis.us/tb3-wheel-tire-set-isw-01-2ea/) $9.40
+[Raspberry pi](https://th.cytron.io/c-raspberry-pi/c-raspberry-pi-main-board/c-raspberry-pi-cm/p-raspberry-pi-cm4-wireless-4gb-ram-lite-no-emmc-and-kits) $4000 Bath
 
 
 # Switch DDS
