@@ -21,6 +21,9 @@ Welcome to the ros2Nav wiki!
 
 [Raspberry pi](https://th.cytron.io/c-raspberry-pi/c-raspberry-pi-main-board/c-raspberry-pi-cm/p-raspberry-pi-cm4-wireless-4gb-ram-lite-no-emmc-and-kits) $4000 Bath (Cytron Thailand)
 
+
+[Powerbank Loop](https://www.eloopthailand.com/collections/e36-12-000-mah-new-arrival/products/e36-12000-mah-black-kerry-express-ems) 599 Bath
+
 Base local made 1000 Bath
 
 
