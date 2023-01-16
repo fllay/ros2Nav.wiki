@@ -6,20 +6,22 @@ Welcome to the ros2Nav wiki!
 
 
 
-[openRB-150 with motor](https://www.robotis.us/openrb-150-starter-kit/) $45.90
+[openRB-150 with motor](https://www.robotis.us/openrb-150-starter-kit/) $45.90 (ROBOTIS, iNEX)
 
-[DYNAMIXEL XL330-M288-T](https://www.robotis.us/dynamixel-xl330-m288-t/) $23.90
+[DYNAMIXEL XL330-M288-T](https://www.robotis.us/dynamixel-xl330-m288-t/) $23.90 (ROBOTIS, iNEX)
 
-[FPX330-S101 4pcs Set](https://www.robotis.us/fpx330-s101-4pcs-set/) $8.70
+[FPX330-S101 4pcs Set](https://www.robotis.us/fpx330-s101-4pcs-set/) $8.70 (ROBOTIS, iNEX)
 
-[TB3 Wheel Tire Set-ISW-01 (2ea)](https://www.robotis.us/tb3-wheel-tire-set-isw-01-2ea/) $9.40
+[TB3 Wheel Tire Set-ISW-01 (2ea)](https://www.robotis.us/tb3-wheel-tire-set-isw-01-2ea/) $9.40 (ROBOTIS, iNEX)
 
-[WitMotion WT61C TTL AHRS ](https://www.aliexpress.com/item/1005002977858846.html?spm=a2g0o.cart.0.0.309f38dafuUnFg&mp=1) $23.31
+[WitMotion WT61C TTL AHRS ](https://www.aliexpress.com/item/1005002977858846.html?spm=a2g0o.cart.0.0.309f38dafuUnFg&mp=1) $23.31 (Aliexpress)
 
 
-[ld06 LiDAR](https://www.aliexpress.com/item/1005003521368426.html?spm=a2g0o.productlist.main.1.50f4df14J2Fsxx&algo_pvid=4dd0cead-d2e5-4cb4-a69d-e2d24f022479&algo_exp_id=4dd0cead-d2e5-4cb4-a69d-e2d24f022479-0&pdp_ext_f=%7B%22sku_id%22%3A%2212000028809964462%22%7D&pdp_npi=2%40dis%21THB%215478.52%213287.11%21%21%21%21%21%40211bf31716738393529707328d0715%2112000028809964462%21sea&curPageLogUid=HBOTxrX2o8w7) $ $99.99
+[ld06 LiDAR](https://www.aliexpress.com/item/1005003521368426.html?spm=a2g0o.productlist.main.1.50f4df14J2Fsxx&algo_pvid=4dd0cead-d2e5-4cb4-a69d-e2d24f022479&algo_exp_id=4dd0cead-d2e5-4cb4-a69d-e2d24f022479-0&pdp_ext_f=%7B%22sku_id%22%3A%2212000028809964462%22%7D&pdp_npi=2%40dis%21THB%215478.52%213287.11%21%21%21%21%21%40211bf31716738393529707328d0715%2112000028809964462%21sea&curPageLogUid=HBOTxrX2o8w7) $ $99.99 (Aliexpress)
 
-[Raspberry pi](https://th.cytron.io/c-raspberry-pi/c-raspberry-pi-main-board/c-raspberry-pi-cm/p-raspberry-pi-cm4-wireless-4gb-ram-lite-no-emmc-and-kits) $4000 Bath
+[Raspberry pi](https://th.cytron.io/c-raspberry-pi/c-raspberry-pi-main-board/c-raspberry-pi-cm/p-raspberry-pi-cm4-wireless-4gb-ram-lite-no-emmc-and-kits) $4000 Bath (Cytron Thailand)
+
+Base local made 1000 Bath
 
 
 # Switch DDS
