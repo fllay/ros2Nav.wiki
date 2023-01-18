@@ -26,7 +26,21 @@ Welcome to the ros2Nav wiki!
 
 Base local made 1000 Bath
 
-
+# Install ROS2 and Gazebo (Host computer)
+```
+   sudo apt update
+   sudo apt upgrade
+   sudo apt update && sudo apt install locales
+   sudo apt install software-properties-common
+   sudo add-apt-repository universe
+   sudo apt update && sudo apt install curl
+   echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+   sudo apt update
+   sudo apt install ros-humble-desktop
+   sudo apt install ros-dev-tools
+   sudo apt install ros-humble-gazebo-ros-pkgs
+   sudo apt install ros-humble-turtlebot3  ros-humble-turtlebot3-msgs ros-humble-turtlebot3-gazebo
+```
 # Switch DDS
 
 Nav2 seems to work well with `cyclonedds`
