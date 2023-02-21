@@ -410,6 +410,14 @@ def generate_launch_description():
     ])
 ```
 
+## Navigate while mapping
+
+```
+ros2 launch slam_async.py
+ros2 launch navigation.py
+```
+
+
 # Navigation
 
 package: `nav2_bringup`
