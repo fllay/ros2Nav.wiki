@@ -40,6 +40,9 @@ dtoverlay=uart5
 enable_uart=1
 ```
 
+
+
+
 # Install ROS2 and Gazebo (Host computer)
 ```
    sudo apt update
@@ -54,7 +57,29 @@ enable_uart=1
    sudo apt install ros-dev-tools
    sudo apt install ros-humble-gazebo-ros-pkgs
    sudo apt install ros-humble-turtlebot3  ros-humble-turtlebot3-msgs ros-humble-turtlebot3-gazebo
+   
+sudo apt-key del F42ED6FBAB17C654 to remove the key you've added, then run
+sudo apt update, then
+sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg, then
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(source /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+
 ```
+
+add the following lines to `.bashrc`
+
+```
+# Replace ".bash" with your shell if you're not using bash
+# Possible values are: setup.bash, setup.sh, setup.zsh
+export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+export ROS_DISTRO=humble
+#export ROS_DOMAIN_ID=69
+#export ROS_LOCALHOST_ONLY=1
+
+source /opt/ros/humble/setup.bash
+source /home/pi/amr_ws/install/local_setup.bash
+```
+
+
 # Switch DDS
 
 Nav2 seems to work well with `cyclonedds`
@@ -70,6 +95,9 @@ Then in `.bashrc` add this line
 ```
 export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
 ```
+
+
+
 # Sensors
 
 LiDAR
