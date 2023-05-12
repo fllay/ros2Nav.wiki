@@ -40,7 +40,16 @@ dtoverlay=uart5
 enable_uart=1
 ```
 
+After reboot, we can use `ls -l /dev` to verify the UARTS
 
+```
+crw-rw----  1 root dialout 204,  64 พ.ค.  12 21:41 ttyAMA0
+crw-rw----  1 root dialout 204,  65 มี.ค.  20 21:32 ttyAMA1
+crw-rw----  1 root dialout 204,  66 มี.ค.  20 21:32 ttyAMA2
+crw-rw----  1 root dialout 204,  67 มี.ค.  20 21:32 ttyAMA3
+crw-rw----  1 root dialout 204,  68 มี.ค.  20 21:32 ttyAMA4
+crw-------  1 root root      3, 192 มี.ค.  20 21:32 ttyb0
+```
 
 
 # Install ROS2 and Gazebo (Host computer)
@@ -62,6 +71,10 @@ sudo apt-key del F42ED6FBAB17C654 to remove the key you've added, then run
 sudo apt update, then
 sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg, then
 echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(source /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+
+
+sudo apt install ros-humble-nav2-costmap-2d 
+
 
 ```
 
