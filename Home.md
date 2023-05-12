@@ -26,6 +26,20 @@ Welcome to the ros2Nav wiki!
 
 Base local made 1000 Bath
 
+
+# Enable UART raspberry pi Ubuntu 22.04
+
+add the following lines to `/boot/firmware/config.txt`
+
+```
+dtdebug=ON
+dtoverlay=uart2
+dtoverlay=uart3
+dtoverlay=uart4
+dtoverlay=uart5
+enable_uart=1
+```
+
 # Install ROS2 and Gazebo (Host computer)
 ```
    sudo apt update
