@@ -76,7 +76,11 @@ echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-a
 sudo apt install ros-humble-nav2-costmap-2d 
 
 
+
+
 ```
+
+when build with Colcon `export MAKEFLAGS="-j 1"`
 
 add the following lines to `.bashrc`
 
