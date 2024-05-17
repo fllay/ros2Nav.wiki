@@ -127,7 +127,7 @@ The last two can be used with Arduino scheduler (`Scheduler.h`) to do parallel t
 
 The following code is for openRB-150 with Dynamixel motor
 
-```
+```cpp
 #include <micro_ros_arduino.h>
 #include <stdio.h>
 #include <rcl/rcl.h>
