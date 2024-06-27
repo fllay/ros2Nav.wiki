@@ -549,6 +549,11 @@ https://www.aliexpress.com/item/1005002977858846.html
 ROS 2 package
 https://github.com/ElettraSciComp/witmotion_IMU_ros/tree/ros2
 
+To build, this package is needed to install
+```
+sudo apt install  libqt6serialbus6-dev 
+```
+
 # Base controller
 
 Microros agent to communicate with OpenCR
