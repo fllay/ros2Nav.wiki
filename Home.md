@@ -995,3 +995,8 @@ def generate_launch_description():
         )
     ])
 ```
+
+Action	Stops at Each Point	Smoothness	Primary Use Case	Action Type
+FollowWaypoints	Yes	Sequential	Patrols, predefined stops	nav2_msgs/action/FollowWaypoints
+FollowPath	No	Smooth continuous	Follow a trajectory or path	nav2_msgs/action/FollowPath
+NavigateThroughPoses	Optional	Flexible (adaptive)	Navigate through multiple poses	nav2_msgs/action/NavigateThroughPoses
