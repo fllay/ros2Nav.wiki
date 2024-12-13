@@ -40,6 +40,19 @@ dtoverlay=uart5
 enable_uart=1
 ```
 
+# Enable UART raspberry pi Ubuntu 24.04
+
+add the following lines to `/boot/firmware/config.txt`
+
+```
+enable_uart=1
+dtoverlay=uart1
+dtoverlay=uart2
+dtoverlay=uart3
+dtoverlay=uart4
+dtoverlay=uart5
+```
+
 After reboot, we can use `ls -l /dev` to verify the UARTS
 
 ```
